@@ -11,26 +11,26 @@
       "name": "Ocean Dragon",
       "coach": "Wassim",
       "logo": "/images/TeamsLogos/ocean-dragon-logo.webp",
-      "played": 44,
+      "played": 45,
       "won": 16,
-      "drawn": 8,
+      "drawn": 9,
       "lost": 20,
-      "goalsFor": 218,
-      "goalsAgainst": 227,
-      "points": 56
+      "goalsFor": 223,
+      "goalsAgainst": 232,
+      "points": 57
     },
     {
       "id": "team-2",
       "name": "Harbor United",
       "coach": "Yassine",
       "logo": "/images/TeamsLogos/harbor-united-logo.webp",
-      "played": 44,
+      "played": 45,
       "won": 20,
-      "drawn": 8,
+      "drawn": 9,
       "lost": 16,
-      "goalsFor": 227,
-      "goalsAgainst": 218,
-      "points": 68
+      "goalsFor": 232,
+      "goalsAgainst": 223,
+      "points": 69
     }
   ],
   "players": [
@@ -94,7 +94,7 @@
       "id": "player-8",
       "name": "Kevin De Bruyne",
       "teamId": "team-1",
-      "goals": 24,
+      "goals": 25,
       "image": "/images/OceanDragonPlayers/images/kevin-de-bruyne.webp",
       "fullImage": "/images/OceanDragonPlayers/fullImages/kevin-de-bruyne.webp"
     },
@@ -174,7 +174,7 @@
       "id": "player-18",
       "name": "Lionel Messi",
       "teamId": "team-2",
-      "goals": 34,
+      "goals": 35,
       "image": "/images/HarborUnitedPlayers/images/lionel-messi.jpg",
       "fullImage": "/images/HarborUnitedPlayers/fullImages/lionel-messi.webp"
     },
@@ -284,14 +284,14 @@
       "name": "Wayne Rooney",
       "teamId": "team-2",
       "image": "/images/wayne-rooney.jpg",
-      "goals": 79,
+      "goals": 83,
       "id": "player-32"
     },
     {
       "name": "Sergio Agüero",
       "teamId": "team-1",
       "image": "/images/sergio-agüero.jpg",
-      "goals": 94,
+      "goals": 98,
       "id": "player-33"
     },
     {
@@ -2290,6 +2290,38 @@
         }
       ],
       "date": "2026-12-13T21:24:25.153Z"
+    },
+    {
+      "id": "match-45",
+      "homeTeamId": "team-1",
+      "awayTeamId": "team-2",
+      "homeTeamName": "Ocean Dragon",
+      "awayTeamName": "Harbor United",
+      "homeGoals": 5,
+      "awayGoals": 5,
+      "scorers": [
+        {
+          "playerId": "player-8",
+          "goals": 1,
+          "isOwnGoal": false
+        },
+        {
+          "playerId": "player-33",
+          "goals": 4,
+          "isOwnGoal": false
+        },
+        {
+          "playerId": "player-18",
+          "goals": 1,
+          "isOwnGoal": false
+        },
+        {
+          "playerId": "player-32",
+          "goals": 4,
+          "isOwnGoal": false
+        }
+      ],
+      "date": "2026-12-13T21:51:11.808Z"
     }
   ],
   "targetMatches": 50
