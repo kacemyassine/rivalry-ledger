@@ -11,25 +11,25 @@
       "name": "Ocean Dragon",
       "coach": "Wassim",
       "logo": "/images/TeamsLogos/ocean-dragon-logo.webp",
-      "played": 45,
-      "won": 16,
+      "played": 46,
+      "won": 17,
       "drawn": 9,
       "lost": 20,
-      "goalsFor": 223,
-      "goalsAgainst": 232,
-      "points": 57
+      "goalsFor": 229,
+      "goalsAgainst": 237,
+      "points": 60
     },
     {
       "id": "team-2",
       "name": "Harbor United",
       "coach": "Yassine",
       "logo": "/images/TeamsLogos/harbor-united-logo.webp",
-      "played": 45,
+      "played": 46,
       "won": 20,
       "drawn": 9,
-      "lost": 16,
-      "goalsFor": 232,
-      "goalsAgainst": 223,
+      "lost": 17,
+      "goalsFor": 237,
+      "goalsAgainst": 229,
       "points": 69
     }
   ],
@@ -102,7 +102,7 @@
       "id": "player-9",
       "name": "Antoine Griezmann",
       "teamId": "team-1",
-      "goals": 42,
+      "goals": 43,
       "image": "/images/OceanDragonPlayers/images/antoine-griezmann.webp",
       "fullImage": "/images/OceanDragonPlayers/fullImages/antoine-griezmann.webp"
     },
@@ -174,7 +174,7 @@
       "id": "player-18",
       "name": "Lionel Messi",
       "teamId": "team-2",
-      "goals": 35,
+      "goals": 36,
       "image": "/images/HarborUnitedPlayers/images/lionel-messi.jpg",
       "fullImage": "/images/HarborUnitedPlayers/fullImages/lionel-messi.webp"
     },
@@ -182,7 +182,7 @@
       "id": "player-19",
       "name": "Ruud Gullit",
       "teamId": "team-2",
-      "goals": 40,
+      "goals": 42,
       "image": "/images/HarborUnitedPlayers/images/ruud-gullit.jpg",
       "fullImage": "/images/HarborUnitedPlayers/fullImages/ruud-gullit.webp"
     },
@@ -238,7 +238,7 @@
       "id": "player-26",
       "name": "Eden Hazard",
       "teamId": "team-2",
-      "goals": 8,
+      "goals": 9,
       "image": "/images/HarborUnitedPlayers/images/eden-hazard.webp",
       "fullImage": "/images/HarborUnitedPlayers/fullImages/eden-hazard.webp"
     },
@@ -284,14 +284,14 @@
       "name": "Wayne Rooney",
       "teamId": "team-2",
       "image": "/images/wayne-rooney.jpg",
-      "goals": 83,
+      "goals": 84,
       "id": "player-32"
     },
     {
       "name": "Sergio Agüero",
       "teamId": "team-1",
       "image": "/images/sergio-agüero.jpg",
-      "goals": 98,
+      "goals": 102,
       "id": "player-33"
     },
     {
@@ -340,7 +340,7 @@
       "name": "Dominik Szoboszlai",
       "teamId": "team-1",
       "image": "/images/dominik-szoboszlai.jpg",
-      "goals": 3,
+      "goals": 4,
       "id": "player-40"
     },
     {
@@ -2322,6 +2322,53 @@
         }
       ],
       "date": "2026-12-13T21:51:11.808Z"
+    },
+    {
+      "id": "match-46",
+      "homeTeamId": "team-1",
+      "awayTeamId": "team-2",
+      "homeTeamName": "Ocean Dragon",
+      "awayTeamName": "Harbor United",
+      "homeGoals": 6,
+      "awayGoals": 5,
+      "scorers": [
+        {
+          "playerId": "player-19",
+          "goals": 2,
+          "isOwnGoal": false
+        },
+        {
+          "playerId": "player-18",
+          "goals": 1,
+          "isOwnGoal": false
+        },
+        {
+          "playerId": "player-32",
+          "goals": 1,
+          "isOwnGoal": false
+        },
+        {
+          "playerId": "player-26",
+          "goals": 1,
+          "isOwnGoal": false
+        },
+        {
+          "playerId": "player-9",
+          "goals": 1,
+          "isOwnGoal": false
+        },
+        {
+          "playerId": "player-40",
+          "goals": 1,
+          "isOwnGoal": false
+        },
+        {
+          "playerId": "player-33",
+          "goals": 4,
+          "isOwnGoal": false
+        }
+      ],
+      "date": "2026-12-15T21:26:42.419Z"
     }
   ],
   "targetMatches": 50
